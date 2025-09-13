@@ -1,0 +1,12 @@
+{
+    "graphs": {
+        "simple-state-graph": "./01-simple-state-graph.py:graph",
+        "chain": "./02-chain.py:graph",
+        "router": "./03-router.py:graph",
+        "agent-memory": "./05-agent-memory.py:graph"
+    },
+    "env": "./.env",
+    "dependencies": [
+        "."
+    ]
+}
